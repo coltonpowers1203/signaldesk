@@ -32,7 +32,7 @@ const click=async(data)=>{for(const fn of listeners.click)await fn(event({closes
 
 (async()=>{
  run('setMode("career");go("studio")');
- assert.equal(run('targets().length'),10);
+ assert.equal(run('targets().length'),40);
  const total=run('careerChannels.reduce((n,c)=>n+careerVariants(targets()[0],targets()[0].contacts[0],c[0]).length,0)');
  assert.equal(total,46);
  for(const t of val('targets()')){
@@ -82,5 +82,5 @@ const click=async(data)=>{for(const fn of listeners.click)await fn(event({closes
  run('setMode("demo");go("studio")');
  assert.doesNotMatch(get('content').innerHTML,/careerVariantCount/);
  assert.match(get('content').innerHTML,/Simulation/);
- console.log('PASS: 46 variants, 10 companies, unique per channel, connection length, recipient switching, cyclic navigation, edit persistence, favorite reopen, reset, copying, backup and isolation.');
+ console.log('PASS: 46 variants, 40 companies, unique per channel, connection length, recipient switching, cyclic navigation, edit persistence, favorite reopen, reset, copying, backup and isolation.');
 })().catch(e=>{console.error(e);process.exitCode=1});
