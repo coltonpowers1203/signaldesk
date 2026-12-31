@@ -1,4 +1,4 @@
-# SignalDesk 2.1
+# SignalDesk 2.2
 
 A local-first cybersecurity sales development and career CRM by Colton Powers. SignalDesk connects technical communication, structured account research, outbound sales practice, and an actionable job-search pipeline.
 
@@ -12,7 +12,7 @@ A local-first cybersecurity sales development and career CRM by Colton Powers. S
 - Starter records merge once without overwriting existing records. Add missing starter leads individually or in bulk.
 - Opportunity details, contact evidence and confidence, location, compensation when published, status and dates, application notes, drag-and-drop pipeline, action center, interview preparation and materials references.
 - Search, editable scores, activity log, custom tasks and sequence templates, career analytics, CSV import/export and full JSON backup/restore.
-- Career outreach studio: 46 recommended approaches across email, LinkedIn messages and connection notes, calls, voicemail, follow-ups and hiring conversations; select an opportunity and recipient, browse forward/back, edit drafts, save favorites and revisit them. Per-opportunity drafts are locally persisted and included in JSON backups. Recommendations use public research context and editable templates; nothing is sent automatically.
+- Career outreach studio: 46 concise, human-first recommended approaches across email, LinkedIn messages and connection notes, calls, voicemail, follow-ups and hiring conversations; select an opportunity and recipient, browse forward/back, edit drafts, save favorites and revisit them. Per-opportunity drafts are locally persisted and included in JSON backups. Recommendations prioritize a clear reason for reaching out, relevant technical or customer-facing experience, and one low-pressure ask. They use public research context and editable templates; nothing is sent automatically.
 
 ## Run
 Open index.html in a modern browser or use GitHub Pages. No build or backend required. To serve locally: `python -m http.server 8000`.

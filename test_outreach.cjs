@@ -42,12 +42,15 @@ const click=async(data)=>{for(const fn of listeners.click)await fn(event({closes
    assert.equal(new Set(variants.map(v=>v.text)).size,variants.length);
    assert(variants.every(v=>v.text.includes(t.company)));
    if(channel==='connection')assert(variants.every(v=>v.text.length<=200),t.company);
+   if(channel==='email'||channel==='followup')assert(variants.every(v=>v.text.split(/\s+/).length<=95),t.company+' '+channel);
+   if(channel==='linkedin')assert(variants.every(v=>v.text.split(/\s+/).length<=65),t.company+' '+channel);
+   if(channel==='voicemail')assert(variants.every(v=>v.text.split(/\s+/).length<=55),t.company+' '+channel);
    assert(variants.every(v=>!v.text.includes('undefined')));
   }
  }
  assert.match(get('content').innerHTML,/Option 1 of 8/);
  assert.match(run('lastOutput'),/Hi Adam,/);
- await click({action:'career-next'});assert.match(get('content').innerHTML,/Option 2 of 8/);assert.match(run('lastOutput'),/email and identity security/i);
+ await click({action:'career-next'});assert.match(get('content').innerHTML,/Option 2 of 8/);assert.match(run('lastOutput'),/identify suspicious email and identity-related threats/i);
  await click({action:'career-prev'});assert.match(get('content').innerHTML,/Option 1 of 8/);
  await click({action:'career-prev'});assert.match(get('content').innerHTML,/Option 8 of 8/);
  await click({action:'career-next'});
